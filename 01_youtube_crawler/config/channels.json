@@ -1,0 +1,66 @@
+[
+  {
+    "name": "Easy English",
+    "topic": "conversation",
+    "url": "https://www.youtube.com/@EasyEnglishVideos/videos",
+    "priority": "high",
+    "description": "Phỏng vấn người bản xứ trên đường phố, hội thoại tự nhiên."
+  },
+  {
+    "name": "BBC Learning English",
+    "topic": "conversation",
+    "url": "https://www.youtube.com/@bbclearningenglish/videos",
+    "priority": "high",
+    "description": "Hội thoại, tình huống giao tiếp, từ vựng rõ ràng."
+  },
+  {
+    "name": "Speak English With Vanessa",
+    "topic": "conversation",
+    "url": "https://www.youtube.com/@SpeakEnglishWithVanessa/videos",
+    "priority": "medium",
+    "description": "Giao tiếp hàng ngày, cụm từ thông dụng."
+  },
+  {
+    "name": "TED-Ed",
+    "topic": "education",
+    "url": "https://www.youtube.com/@TEDEd/videos",
+    "priority": "high",
+    "description": "Khoa học, lịch sử, tâm lý học, câu giải thích có cấu trúc."
+  },
+  {
+    "name": "TED",
+    "topic": "education",
+    "url": "https://www.youtube.com/@TED/videos",
+    "priority": "high",
+    "description": "Diễn thuyết học thuật, khoa học, xã hội, có dự án dịch thuật chuẩn."
+  },
+  {
+    "name": "CrashCourse",
+    "topic": "education",
+    "url": "https://www.youtube.com/@crashcourse/videos",
+    "priority": "medium",
+    "description": "Sinh học, lịch sử, kinh tế, thuật ngữ chuyên ngành."
+  },
+  {
+    "name": "Wolters World",
+    "topic": "travel",
+    "url": "https://www.youtube.com/@woltersworld/videos",
+    "priority": "high",
+    "description": "Kinh nghiệm du lịch, văn hóa các nước."
+  },
+  {
+    "name": "Kara and Nate",
+    "topic": "travel",
+    "url": "https://www.youtube.com/@KaraandNate/videos",
+    "priority": "medium",
+    "description": "Vlog du lịch, trải nghiệm thực tế."
+  },
+  {
+    "name": "Mark Wiens",
+    "topic": "travel",
+    "url": "https://www.youtube.com/@migrationology/videos",
+    "priority": "medium",
+    "description": "Ẩm thực, trải nghiệm văn hóa địa phương."
+  }
+]
+

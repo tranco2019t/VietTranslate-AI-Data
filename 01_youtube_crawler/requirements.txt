@@ -1,0 +1,7 @@
+yt-dlp>=2024.0.0
+youtube-transcript-api>=0.6.2
+pandas>=2.0.0
+tqdm>=4.66.0
+sentence-transformers>=2.2.0
+torch>=2.0.0
+
